@@ -4,6 +4,18 @@ A Windows desktop application for managing isolated browser profiles and session
 
 Designed for hands-on browser workflows that need separated profile data and configurable region and network settings.
 
+## Demo
+
+https://github.com/user-attachments/assets/6c997d81-5167-47b7-9c3e-27c667e63f2a
+
+## Screenshots
+
+<table>
+  <tr>
+    <td><a href="assets/media/screenshot-01.jpg"><img src="assets/media/screenshot-01.jpg" alt="Antik screenshot 1" width="260" /></a></td>
+  </tr>
+</table>
+
 ## Highlights
 
 - Manage browser profiles and sessions through a desktop interface
